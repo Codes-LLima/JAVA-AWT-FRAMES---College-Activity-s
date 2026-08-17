@@ -1,13 +1,8 @@
 package br.unip.Exercicio03;
 
-import br.unip.Exercicio01.Exercicio01;
 
-import javax.lang.model.element.NestingKind;
 import java.awt.*;
-import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
-import java.awt.event.WindowAdapter;
-import java.awt.event.WindowEvent;
+import java.awt.event.*;
 
 public class Exercicio03 extends Frame implements ActionListener {
     Label lbl1, lbl2, resultado;
@@ -62,7 +57,4 @@ public class Exercicio03 extends Frame implements ActionListener {
         new Exercicio03();
     }
 
-
 }
-
-
